@@ -7,4 +7,4 @@
 + [Backend Routes](https://github.com/Jasonchu94/YEP/wiki/Backend-Routes)
 + [Frontend Routes](https://github.com/Jasonchu94/YEP/wiki/Frontend-Routes)
 + [Components](https://github.com/Jasonchu94/YEP/wiki/Components)
-+ [Sample State]()
++ [Sample State](https://github.com/Jasonchu94/YEP/wiki/Sample-State)
