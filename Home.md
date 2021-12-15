@@ -6,5 +6,5 @@
 + [Database Schema](https://github.com/Jasonchu94/YEP/wiki/Database-Schema)
 + [Backend Routes](https://github.com/Jasonchu94/YEP/wiki/Backend-Routes)
 + [Frontend Routes](https://github.com/Jasonchu94/YEP/wiki/Frontend-Routes)
-+ [Components]()
++ [Components](https://github.com/Jasonchu94/YEP/wiki/Components)
 + [Sample State]()
