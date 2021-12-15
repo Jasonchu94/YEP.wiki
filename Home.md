@@ -5,6 +5,6 @@
 + [MVP LIST](https://github.com/Jasonchu94/FSP/wiki/MVP-List)
 + [Database Schema](https://github.com/Jasonchu94/YEP/wiki/Database-Schema)
 + [Backend Routes](https://github.com/Jasonchu94/YEP/wiki/Backend-Routes)
-+ [Frontend Routes]()
++ [Frontend Routes](https://github.com/Jasonchu94/YEP/wiki/Frontend-Routes)
 + [Components]()
 + [Sample State]()
