@@ -3,7 +3,7 @@
 ## [Live Link](YEPYEPYEP.YEP)
 
 + [MVP LIST](https://github.com/Jasonchu94/FSP/wiki/MVP-List)
-+ [Database Schema]()
++ [Database Schema](https://github.com/Jasonchu94/YEP/wiki/Database-Schema)
 + [Backend Routes]()
 + [Frontend Routes]()
 + [Components]()
