@@ -1,3 +1,10 @@
-Welcome to the FSP wiki!
+Welcome to the YEP wiki page! Here you can access contents about my app by subcategory.
 
--[MVP LIST](https://github.com/Jasonchu94/FSP/wiki/MVP-List)
+-[Live Link](YEPYEPYEP.YEP)
+
++[MVP LIST](https://github.com/Jasonchu94/FSP/wiki/MVP-List)
++[Database Schema]()
++[Backend Routes]()
++[Frontend Routes]()
++[Components]()
++[Sample State]()
