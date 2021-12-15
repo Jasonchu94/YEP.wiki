@@ -20,3 +20,18 @@ Yep is a clone of Yelp - a social media application allowing users to upload bus
 ### Search/Filter(2-3 days)
 + A Search bar will be shown on every page to give all users access to move freely between pages. 
 + The resulting search will list businesses based on search keywords and relative proximity. 
++ While searching for a business, a filter tool will be available to give more precise parameters for the search
+
+### Reviews/Ratings(2 days)
++ Logged in users can leave reviews and ratings on a business page.
++ All users, regardless of being logged in, can scroll through all ratings and reviews for a business page.
++ Ratings will be a calculated average from all submitted ratings
+
+### Map(2-3 days)
++ Regardless of being logged in, users can utilize map to view location of the business
++ Business pages have a map to show their location
+
+### Production ReadME(0.5 days)
+
+
+
