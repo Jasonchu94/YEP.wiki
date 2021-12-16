@@ -12,9 +12,9 @@
 |`created_at`   | datetime  | not null  |
 |`updated_at`   | datetime  | not null  |
 
-user has many reviews
+User has many reviews
 <br>
-session_token indexed
+Session token indexed
 
 # `Business Pages`
 |Column Name   | Data Type  | Information  |
@@ -35,8 +35,48 @@ session_token indexed
 | `created_at`  | datetime  |not null   |
 |  `updated_at` |  datetime |not null|
 
-name, longitude, latitude indexed
+Name, longitude, latitude indexed
 <br>
-has many categories
+Has many categories
 <br>
-has many reviews
+Has many reviews
+
+# `Reviews`
+|Column Name   | Data Type  | Information  |
+|---|---|---|
+| `id`  | integer  |  not null, primary key|
+| `ratings`  | integer  |not null   |
+| `message`  | text   | not null   |
+| `user_id`  |  integer  | not null, foreign key  |
+| `business_id`  | integer   | not null, foreign key  |
+| `created at`  | datetime  | not null   |
+| `updated at`  | datetime  | not null  |
+
+Review belongs to a user
+<br>
+Review belongs to a business
+<br>
+User ID and Business ID Indexed
+
+# `Categories`
+|Column Name   | Data Type  | Information  |
+|---|---|---|
+| `id`  | integer  |  not null, primary key|
+| `name`  | string  |not null   |
+| `created at`  | datetime  | not null   |
+| `updated at`  | datetime  | not null  |
+
+Category has many business pages
+
+# `Business-Categories`
+|Column Name   | Data Type  | Information  |
+|---|---|---|
+| `id`  | integer  |  not null, primary key|
+| `category_id`  | integer  |  not null, primary key|
+| `business_id`  | integer  |not null   |
+| `created at`  | datetime  | not null   |
+| `updated at`  | datetime  | not null  |
+
+Joins table for Business/Category
+<br> 
+Business ID and Category ID indexed
