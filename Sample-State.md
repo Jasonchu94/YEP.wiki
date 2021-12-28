@@ -63,9 +63,8 @@
             }
         },
         
-    },
     ui: {
-        loading: true/false
+       loading: true/false
     },
     errors: {
         login: ["Incorrect email and/or password"],
