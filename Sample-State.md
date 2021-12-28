@@ -30,7 +30,7 @@
                 website: "www.mcdonalds.com",
                 priceRange: "$",
                 reviews: [2],
-                categories: [1,2,4,5,6]
+                categories: [Dinner, Restaurant, Coffee, Burger, Fast Food]
             },
             4: {
                 id: 4,
@@ -43,7 +43,7 @@
                 website: "www.maggianos.com",
                 priceRange: "$$",
                 reviews: [1],
-                categories: [1,2,4]
+                categories: [Dinner, Restaurant, Coffee, Italian, Pasta]
             }
         },
         reviews: {
@@ -62,32 +62,7 @@
                 business_id: 1,
             }
         },
-        categories: {
-            1: {
-                id: 1,
-                name: "Dinner"
-            },
-            2: {
-                id: 2,
-                name: "Restaurant"
-            },
-            3: {
-                id: 3,
-                name: "Asian"
-            },
-            4: {
-                id: 4,
-                name: "Coffee"
-            },
-            5: {
-                id: 5,
-                name: "Burger"
-            },
-            6: {
-                id: 6,
-                name: "Fast Food"
-            }
-        }
+        
     },
     ui: {
         loading: true/false
