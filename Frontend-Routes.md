@@ -1,1 +1,23 @@
-FE routes go here
+* `/`
+    - `Homepage`
+* `/login`
+    - `SessionForm`
+* `/signup`
+    - `SessionForm`
+* `/index`
+    - `BusinessesIndex`
+        * `Map`
+        * `BusinessesIndexItem`
+* `/businesses/:id`
+    - `BusinessComponent`
+        * `Location`
+            - `Map`
+            - `Hours`
+        * `Photos`
+        * `ReviewsIndex`
+* `/reviews/new`
+    - `ReviewForm`
+* `/reviews/:reviewId`
+    - `ShowReviewForm`
+* `/reviews/:reviewId/edit`
+    - `EditReviewForm`
