@@ -14,10 +14,7 @@
             - `Map`
             - `Hours`
         * `Photos`
-        * `ReviewsIndex`
-* `/reviews/new`
-    - `ReviewForm`
-* `/reviews/:reviewId`
-    - `ShowReviewForm`
-* `/reviews/:reviewId/edit`
-    - `EditReviewForm`
+    - `ReviewComponent`
+        * `Reviews`
+           - `ReviewForm`
+          
