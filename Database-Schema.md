@@ -14,6 +14,8 @@
 
 User has many reviews
 <br>
+Session token indexed
+<br>
 
 # `Business Pages`
 |Column Name   | Data Type  | Information  |
@@ -32,10 +34,11 @@ User has many reviews
 |  `updated_at` |  datetime |not null|
 | `categories`  |string   |not null   |
 | `latitude `  | float  |not null, indexed   |
+| `longitude `  | float  |not null, indexed   |
 | `created_at`  | datetime  |not null   |
 |  `updated_at` |  datetime |not null|
 
-Has many categories
+name, latitude, longitude indexed
 <br>
 Has many reviews
 
@@ -50,8 +53,14 @@ Has many reviews
 | `created at`  | datetime  | not null   |
 | `updated at`  | datetime  | not null  |
 
+User_id and Business_id indexed
+<br>
 Review belongs to a user
 <br>
 Review belongs to a business
+<br>
+User_id foreign key from users table
+<br>
+Business_id foreign key from businesses table
 
 
